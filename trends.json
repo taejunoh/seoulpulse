@@ -1,0 +1,1051 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T18:16:14Z",
+  "next_update_hint": "2026-12-19T18:46:14Z",
+  "rank_change_basis_at": "2026-12-19T11:46:25Z",
+  "cold_start": false,
+  "items": [
+    {
+      "id": "tws",
+      "rank": 1,
+      "prev_rank": 1,
+      "change": "same",
+      "change_amount": 0,
+      "name": "TWS",
+      "name_ko": "투어스",
+      "score": 49.6,
+      "korea_first": false,
+      "why": "\"연애의 조건\" views up 3.3x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/SMwdcuPJn68/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 70584,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 3.35,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 308,
+        "wiki_ko_ratio": 2.32,
+        "wiki_en_views": 1277,
+        "wiki_en_ratio": 1.61,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.884,
+        "accel": 0.872,
+        "new_release": 0.0,
+        "wiki": 0.205,
+        "news": 0.0,
+        "search": 0.144
+      },
+      "top_video": {
+        "video_id": "SMwdcuPJn68",
+        "title": "[선공개] K-Choreo 8K 투어스 직캠 '연애의 조건' (TWS Choreography) @2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
+        "url": "https://www.youtube.com/watch?v=SMwdcuPJn68",
+        "kind": "perf",
+        "published_at": "2026-12-14T11:00:03Z",
+        "views": 7563767,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UC8C6QOPDVYwmuaSBZksefdg",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/TWS_(group)",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/TWS_(%EC%9D%8C%EC%95%85_%EA%B7%B8%EB%A3%B9)"
+      }
+    },
+    {
+      "id": "stray-kids",
+      "rank": 2,
+      "prev_rank": 2,
+      "change": "same",
+      "change_amount": 0,
+      "name": "Stray Kids",
+      "name_ko": "스트레이 키즈",
+      "score": 46.3,
+      "korea_first": false,
+      "why": "\"Irreplaceable\" views up 2.8x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/yiCVIT5q3Uw/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 411999,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 2.81,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 34,
+        "wiki_ko_ratio": 0.73,
+        "wiki_en_views": 1651,
+        "wiki_en_ratio": 0.88,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 1.0,
+        "accel": 0.746,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.01
+      },
+      "top_video": {
+        "video_id": "yiCVIT5q3Uw",
+        "title": "Stray Kids \"Irreplaceable\" M/V",
+        "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+        "kind": "mv",
+        "published_at": "2026-12-17T05:00:01Z",
+        "views": 22247118,
+        "channel_name": "JYP Entertainment"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UC9rMiEjNaCSsebs31MRDCRA",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/Stray_Kids"
+      }
+    },
+    {
+      "id": "fromis-9",
+      "rank": 3,
+      "prev_rank": 4,
+      "change": "up",
+      "change_amount": 1,
+      "name": "fromis_9",
+      "name_ko": "프로미스나인",
+      "score": 37.5,
+      "korea_first": false,
+      "why": "\"fromis_9 (프로미스나인) [2026…\" views up 2.3x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/nY7hzJ94tlM/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 33660,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 2.33,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 154,
+        "wiki_ko_ratio": 2.73,
+        "wiki_en_views": 373,
+        "wiki_en_ratio": 1.39,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.405,
+        "accel": 0.61,
+        "new_release": 0.0,
+        "wiki": 0.385,
+        "news": 0.0,
+        "search": 0.65
+      },
+      "top_video": {
+        "video_id": "nY7hzJ94tlM",
+        "title": "미스터 (원곡 : 카라) - fromis_9 (프로미스나인) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
+        "url": "https://www.youtube.com/watch?v=nY7hzJ94tlM",
+        "kind": "show",
+        "published_at": "2026-12-18T12:17:46Z",
+        "views": 908757,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": null,
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Fromis_9",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/Fromis_9"
+      }
+    },
+    {
+      "id": "jisoo",
+      "rank": 4,
+      "prev_rank": 5,
+      "change": "up",
+      "change_amount": 1,
+      "name": "JISOO",
+      "name_ko": "지수",
+      "score": 32.9,
+      "korea_first": false,
+      "why": "\"SUN SHOWERS from THE AN…\" views up 1.7x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/REUpBcmDbTE/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 5993,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.72,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 152,
+        "wiki_ko_ratio": 0.55,
+        "wiki_en_views": 1451,
+        "wiki_en_ratio": 0.85,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.772,
+        "accel": 0.391,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "REUpBcmDbTE",
+        "title": "JISOO - SUN SHOWERS from THE ANGRY BIRDS MOVIE 3 (Official MV)",
+        "url": "https://www.youtube.com/watch?v=REUpBcmDbTE",
+        "kind": "mv",
+        "published_at": "2026-11-20T05:00:06Z",
+        "views": 8539445,
+        "channel_name": "JISOO"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCRE-097LGtx_Zo7LrHvkycA",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Jisoo",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%88%98_(%EA%B0%80%EC%88%98)"
+      }
+    },
+    {
+      "id": "cortis",
+      "rank": 5,
+      "prev_rank": 3,
+      "change": "down",
+      "change_amount": 2,
+      "name": "CORTIS",
+      "name_ko": "코르티스",
+      "score": 32.6,
+      "korea_first": false,
+      "why": "\"상남자 (Boy In Luv)\" views up 2.1x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/GheX4dEtXvs/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 31285,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 2.12,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 69,
+        "wiki_ko_ratio": 0.52,
+        "wiki_en_views": 1370,
+        "wiki_en_ratio": 0.86,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.698,
+        "accel": 0.542,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "GheX4dEtXvs",
+        "title": "[선공개 현장직캠 4K] 코르티스 '상남자 (Boy In Luv)' CORTIS 4K LIVECAM Ver. @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+        "url": "https://www.youtube.com/watch?v=GheX4dEtXvs",
+        "kind": "perf",
+        "published_at": "2026-12-16T09:30:29Z",
+        "views": 3113897,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": null,
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Cortis",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/CORTIS"
+      }
+    },
+    {
+      "id": "ateez",
+      "rank": 6,
+      "prev_rank": 6,
+      "change": "same",
+      "change_amount": 0,
+      "name": "ATEEZ",
+      "name_ko": "에이티즈",
+      "score": 29.6,
+      "korea_first": false,
+      "why": "\"MEOVV [2026 KBS 가요대축제 글…\" views up 2.4x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/3HpASTr_SLg/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 52120,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 2.37,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 265,
+        "wiki_ko_ratio": 1.66,
+        "wiki_en_views": 1028,
+        "wiki_en_ratio": 0.79,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.51,
+        "accel": 0.623,
+        "new_release": 0.0,
+        "wiki": 0.122,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "3HpASTr_SLg",
+        "title": "BAD (원곡 : ATEEZ) - MEOVV [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
+        "url": "https://www.youtube.com/watch?v=3HpASTr_SLg",
+        "kind": "show",
+        "published_at": "2026-12-18T13:09:27Z",
+        "views": 1332805,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UC2e4Ukj5Pfr7cb3KpJAFBdQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Ateez",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
+      }
+    },
+    {
+      "id": "meovv",
+      "rank": 7,
+      "prev_rank": 16,
+      "change": "up",
+      "change_amount": 9,
+      "name": "MEOVV",
+      "name_ko": "미야오",
+      "score": 29.3,
+      "korea_first": true,
+      "why": "Video views up 4.0x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/NYePJ1qQM_M/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 9978,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 4.0,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": null,
+        "wiki_ko_ratio": null,
+        "wiki_en_views": 557,
+        "wiki_en_ratio": 1.06,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.214,
+        "accel": 1.0,
+        "new_release": 0.0,
+        "wiki": 0.013,
+        "news": 0.0,
+        "search": 0.75
+      },
+      "top_video": {
+        "video_id": "NYePJ1qQM_M",
+        "title": "어떻게 그런 말을 할 수 있어?🚰·̫🚰 | 예능학개론 EP.2",
+        "url": "https://www.youtube.com/watch?v=NYePJ1qQM_M",
+        "kind": "other",
+        "published_at": "2026-12-17T10:00:12Z",
+        "views": 313271,
+        "channel_name": "MEOVV"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCowiwt93gqGlNG4k5VDxO-w",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Meovv",
+        "wikipedia_ko": null
+      }
+    },
+    {
+      "id": "babymonster",
+      "rank": 8,
+      "prev_rank": 7,
+      "change": "down",
+      "change_amount": 1,
+      "name": "BABYMONSTER",
+      "name_ko": "베이비몬스터",
+      "score": 29.0,
+      "korea_first": false,
+      "why": "\"INTRO + DESERVE + 춤(CHO…\" views up 1.8x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/iIaw6HvS09Y/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 8426,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.8,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 37,
+        "wiki_ko_ratio": 0.69,
+        "wiki_en_views": 977,
+        "wiki_en_ratio": 0.92,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.648,
+        "accel": 0.422,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "iIaw6HvS09Y",
+        "title": "[#2026MAMA] BABYMONSTER - INTRO + DESERVE + 춤(CHOOM) (MAMA Ver.) | Mnet 261120 방송",
+        "url": "https://www.youtube.com/watch?v=iIaw6HvS09Y",
+        "kind": "show",
+        "published_at": "2026-11-20T10:26:38Z",
+        "views": 11402624,
+        "channel_name": "Mnet K-POP"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCqwUnggBBct-AY2lAdI88jQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Babymonster",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0"
+      }
+    },
+    {
+      "id": "illit",
+      "rank": 9,
+      "prev_rank": 8,
+      "change": "down",
+      "change_amount": 1,
+      "name": "ILLIT",
+      "name_ko": "아일릿",
+      "score": 26.5,
+      "korea_first": false,
+      "why": "\"It′s Me (MAMA Ver.) + D…\" views up 1.7x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/a7xzBj-vYQ8/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 5528,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.74,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 143,
+        "wiki_ko_ratio": 0.98,
+        "wiki_en_views": 1654,
+        "wiki_en_ratio": 0.84,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.586,
+        "accel": 0.399,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "a7xzBj-vYQ8",
+        "title": "[#2026MAMA] 아일릿 (ILLIT) - It′s Me (MAMA Ver.) + D.B : SECRET AGENT + 체포하겠어 | Mnet 261120 방송",
+        "url": "https://www.youtube.com/watch?v=a7xzBj-vYQ8",
+        "kind": "show",
+        "published_at": "2026-11-20T11:46:10Z",
+        "views": 7703752,
+        "channel_name": "Mnet K-POP"
+      },
+      "headlines": [
+        {
+          "title": "ALLDAY PROJECT Youngseo’s Comments About ILLIT Spark Speculations About Her Departure From Group",
+          "url": "https://www.koreaboo.com/news/allday-project-youngseos-comments-illit-spark-speculations-departure/",
+          "source_id": "koreaboo",
+          "source_name": "Koreaboo",
+          "lang": "en",
+          "published_at": "2026-12-18T10:20:39Z"
+        }
+      ],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCEpFoWeCMCo5z3EvWaz6hQQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Illit",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/ILLIT"
+      }
+    },
+    {
+      "id": "yena",
+      "rank": 10,
+      "prev_rank": 15,
+      "change": "up",
+      "change_amount": 5,
+      "name": "YENA",
+      "name_ko": "최예나",
+      "score": 23.6,
+      "korea_first": false,
+      "why": "\"권은비 (KWON EUNBI) X YENA…\" views up 2.5x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/lK1VzGXu3vw/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 26192,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 2.46,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 383,
+        "wiki_ko_ratio": 1.41,
+        "wiki_en_views": 428,
+        "wiki_en_ratio": 0.86,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.367,
+        "accel": 0.649,
+        "new_release": 0.0,
+        "wiki": 0.035,
+        "news": 0.0,
+        "search": 0.112
+      },
+      "top_video": {
+        "video_id": "lK1VzGXu3vw",
+        "title": "Ma Boy (원곡 : 씨스타19) - 권은비 (KWON EUNBI) X YENA(최예나) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
+        "url": "https://www.youtube.com/watch?v=lK1VzGXu3vw",
+        "kind": "show",
+        "published_at": "2026-12-18T12:54:43Z",
+        "views": 652985,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": null,
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Choi_Ye-na",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%98%88%EB%82%98"
+      }
+    },
+    {
+      "id": "kiiikiii",
+      "rank": 11,
+      "prev_rank": 10,
+      "change": "down",
+      "change_amount": 1,
+      "name": "KiiiKiii",
+      "name_ko": "키키",
+      "score": 23.5,
+      "korea_first": true,
+      "why": "Korean searches 3.7x normal, EN quiet",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/nPaVWoa-5DE/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 5928,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.79,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": null,
+        "wiki_ko_ratio": null,
+        "wiki_en_views": 310,
+        "wiki_en_ratio": 1.08,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.142,
+        "accel": 0.418,
+        "new_release": 0.0,
+        "wiki": 0.015,
+        "news": 0.0,
+        "search": 1.0
+      },
+      "top_video": {
+        "video_id": "nPaVWoa-5DE",
+        "title": "404 (New Era) + Pop Off Pop Off (Y2K Ver.) - KiiiKiii [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
+        "url": "https://www.youtube.com/watch?v=nPaVWoa-5DE",
+        "kind": "show",
+        "published_at": "2026-12-18T11:27:53Z",
+        "views": 216217,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCaHwGJXFb28TekZMf7iFg5Q",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/KiiiKiii",
+        "wikipedia_ko": null
+      }
+    },
+    {
+      "id": "izna",
+      "rank": 12,
+      "prev_rank": 11,
+      "change": "down",
+      "change_amount": 1,
+      "name": "izna",
+      "name_ko": "이즈나",
+      "score": 22.9,
+      "korea_first": true,
+      "why": "Korean searches 3.6x normal, EN quiet",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/PyrLjTPJ19k/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 769,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 0.25,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 41,
+        "wiki_ko_ratio": 2.13,
+        "wiki_en_views": 336,
+        "wiki_en_ratio": 1.24,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.332,
+        "accel": -0.5,
+        "new_release": 0.0,
+        "wiki": 0.076,
+        "news": 0.0,
+        "search": 1.0
+      },
+      "top_video": {
+        "video_id": "PyrLjTPJ19k",
+        "title": "izna 'IWALY (사랑으로 남길)'ㅣSpecial Performance Video",
+        "url": "https://www.youtube.com/watch?v=PyrLjTPJ19k",
+        "kind": "perf",
+        "published_at": "2026-11-25T09:00:01Z",
+        "views": 7631752,
+        "channel_name": "izna (이즈나)"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCfbYNlxgLuKJXQZEhkMmaCQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Izna",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/Izna"
+      }
+    },
+    {
+      "id": "ive",
+      "rank": 13,
+      "prev_rank": 13,
+      "change": "same",
+      "change_amount": 0,
+      "name": "IVE",
+      "name_ko": "아이브",
+      "score": 22.4,
+      "korea_first": false,
+      "why": "\"SNAKESKIN + BLACKHOLE +…\" views up 1.7x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/oRA3eTWh5Jk/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 3999,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.69,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 51,
+        "wiki_ko_ratio": 0.84,
+        "wiki_en_views": 694,
+        "wiki_en_ratio": 0.73,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.477,
+        "accel": 0.379,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "oRA3eTWh5Jk",
+        "title": "[#2026MAMA] IVE - SNAKESKIN + BLACKHOLE + BANG BANG | Mnet 261121 방송",
+        "url": "https://www.youtube.com/watch?v=oRA3eTWh5Jk",
+        "kind": "show",
+        "published_at": "2026-11-21T08:50:30Z",
+        "views": 5544023,
+        "channel_name": "Mnet K-POP"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UC-Fnix71vRP64WXeo0ikd0Q",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Ive_(group)",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/IVE"
+      }
+    },
+    {
+      "id": "mamamoo",
+      "rank": 14,
+      "prev_rank": null,
+      "change": "new",
+      "change_amount": 0,
+      "name": "MAMAMOO",
+      "name_ko": "마마무",
+      "score": 20.7,
+      "korea_first": false,
+      "why": "\"마마무 (MAMAMOO) [2026 KBS…\" views up 2.3x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/tGZ_-WwTBaw/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 16743,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 2.27,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 241,
+        "wiki_ko_ratio": 1.79,
+        "wiki_en_views": 337,
+        "wiki_en_ratio": 1.39,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.268,
+        "accel": 0.591,
+        "new_release": 0.0,
+        "wiki": 0.143,
+        "news": 0.0,
+        "search": 0.253
+      },
+      "top_video": {
+        "video_id": "tGZ_-WwTBaw",
+        "title": "4 Flowers + 별이 빛나는 밤 - 마마무 (MAMAMOO) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
+        "url": "https://www.youtube.com/watch?v=tGZ_-WwTBaw",
+        "kind": "show",
+        "published_at": "2026-12-18T13:26:01Z",
+        "views": 442108,
+        "channel_name": "KBS Kpop"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCuhAUMLzJxlP1W7mEk0_6lA",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Mamamoo",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A7%88%EB%AC%B4"
+      }
+    },
+    {
+      "id": "enhypen",
+      "rank": 15,
+      "prev_rank": 19,
+      "change": "up",
+      "change_amount": 4,
+      "name": "ENHYPEN",
+      "name_ko": "엔하이픈",
+      "score": 20.5,
+      "korea_first": false,
+      "why": "\"I Want You\" views up 1.7x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/wrNVk-UEE94/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 2279,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.74,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 24,
+        "wiki_ko_ratio": 0.38,
+        "wiki_en_views": 856,
+        "wiki_en_ratio": 0.88,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.416,
+        "accel": 0.398,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "wrNVk-UEE94",
+        "title": "ENHYPEN(엔하이픈) 'I Want You' (4K) | STUDIO CHOOM ORIGINAL",
+        "url": "https://www.youtube.com/watch?v=wrNVk-UEE94",
+        "kind": "show",
+        "published_at": "2026-11-23T12:00:29Z",
+        "views": 2826703,
+        "channel_name": "STUDIO CHOOM [스튜디오 춤]"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": null,
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Enhypen",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/ENHYPEN"
+      }
+    },
+    {
+      "id": "akmu",
+      "rank": 16,
+      "prev_rank": 9,
+      "change": "down",
+      "change_amount": 7,
+      "name": "AKMU",
+      "name_ko": "악뮤",
+      "score": 20.2,
+      "korea_first": false,
+      "why": "\"손님 (The Guest)\" steady at 2.7K views/hr",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/UiUPgx8MmG0/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 2742,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.01,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 28,
+        "wiki_ko_ratio": 0.67,
+        "wiki_en_views": 114,
+        "wiki_en_ratio": 0.79,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.574,
+        "accel": 0.008,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "UiUPgx8MmG0",
+        "title": "AKMU - '손님 (The Guest)' M/V",
+        "url": "https://www.youtube.com/watch?v=UiUPgx8MmG0",
+        "kind": "mv",
+        "published_at": "2026-12-01T09:00:08Z",
+        "views": 3948477,
+        "channel_name": "AKMU"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCIcXK1CI8URMIqNO_1cehiQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/AKMU",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/AKMU"
+      }
+    },
+    {
+      "id": "taeyeon",
+      "rank": 17,
+      "prev_rank": 12,
+      "change": "down",
+      "change_amount": 5,
+      "name": "TAEYEON",
+      "name_ko": "태연",
+      "score": 19.8,
+      "korea_first": false,
+      "why": "\"Unspecial\" steady at 2.5K views/hr",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/facbcD1b2B4/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 2474,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.03,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 88,
+        "wiki_ko_ratio": 0.86,
+        "wiki_en_views": 387,
+        "wiki_en_ratio": 0.71,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.558,
+        "accel": 0.021,
+        "new_release": 0.0,
+        "wiki": 0.0,
+        "news": 0.0,
+        "search": 0.0
+      },
+      "top_video": {
+        "video_id": "facbcD1b2B4",
+        "title": "TAEYEON 태연 'Unspecial' MV",
+        "url": "https://www.youtube.com/watch?v=facbcD1b2B4",
+        "kind": "mv",
+        "published_at": "2026-11-30T09:00:35Z",
+        "views": 3709761,
+        "channel_name": "SMTOWN"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": null,
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Taeyeon",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%ED%83%9C%EC%97%B0"
+      }
+    },
+    {
+      "id": "allday-project",
+      "rank": 18,
+      "prev_rank": null,
+      "change": "new",
+      "change_amount": 0,
+      "name": "ALLDAY PROJECT",
+      "name_ko": "올데이 프로젝트",
+      "score": 19.0,
+      "korea_first": true,
+      "why": "Korean searches 2.0x normal, EN quiet",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/_Kfx4L0p3SI/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 1310,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 0.63,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 47,
+        "wiki_ko_ratio": 1.47,
+        "wiki_en_views": 409,
+        "wiki_en_ratio": 0.87,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.324,
+        "accel": -0.337,
+        "new_release": 0.0,
+        "wiki": 0.016,
+        "news": 0.017,
+        "search": 0.518
+      },
+      "top_video": {
+        "video_id": "_Kfx4L0p3SI",
+        "title": "[#2026MAMA] CL X ALLDAY PROJECT - ‘STILL THE BADDEST’ | Mnet 261120 방송",
+        "url": "https://www.youtube.com/watch?v=_Kfx4L0p3SI",
+        "kind": "show",
+        "published_at": "2026-11-20T13:27:48Z",
+        "views": 5052694,
+        "channel_name": "Mnet K-POP"
+      },
+      "headlines": [
+        {
+          "title": "ALLDAY PROJECT Youngseo’s Comments About ILLIT Spark Speculations About Her Departure From Group",
+          "url": "https://www.koreaboo.com/news/allday-project-youngseos-comments-illit-spark-speculations-departure/",
+          "source_id": "koreaboo",
+          "source_name": "Koreaboo",
+          "lang": "en",
+          "published_at": "2026-12-18T10:20:39Z"
+        }
+      ],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCKOY4n0sv1pAPs5E4LxtSXQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/AllDay_Project",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/ALLDAY_PROJECT"
+      }
+    },
+    {
+      "id": "txt",
+      "rank": 19,
+      "prev_rank": null,
+      "change": "new",
+      "change_amount": 0,
+      "name": "TOMORROW X TOGETHER",
+      "name_ko": "투모로우바이투게더",
+      "score": 18.8,
+      "korea_first": false,
+      "why": "\"Sweet Dreams\" steady at 959 views/hr",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/T_wGArLELD0/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 959,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 0.94,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 70,
+        "wiki_ko_ratio": 1.18,
+        "wiki_en_views": 915,
+        "wiki_en_ratio": 1.15,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.453,
+        "accel": -0.048,
+        "new_release": 0.0,
+        "wiki": 0.036,
+        "news": 0.0,
+        "search": 0.299
+      },
+      "top_video": {
+        "video_id": "T_wGArLELD0",
+        "title": "TXT (투모로우바이투게더) ‘Sweet Dreams’ Official MV",
+        "url": "https://www.youtube.com/watch?v=T_wGArLELD0",
+        "kind": "mv",
+        "published_at": "2026-11-30T03:00:02Z",
+        "views": 1604461,
+        "channel_name": "HYBE LABELS"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCtiObj3CsEAdNU6ZPWDsddQ",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Tomorrow_X_Together",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/%ED%88%AC%EB%AA%A8%EB%A1%9C%EC%9A%B0%EB%B0%94%EC%9D%B4%ED%88%AC%EA%B2%8C%EB%8D%94"
+      }
+    },
+    {
+      "id": "nmixx",
+      "rank": 20,
+      "prev_rank": null,
+      "change": "new",
+      "change_amount": 0,
+      "name": "NMIXX",
+      "name_ko": "엔믹스",
+      "score": 18.7,
+      "korea_first": false,
+      "why": "\"Heavy Serenade\" views up 1.5x vs. normal decay",
+      "why_source": "template",
+      "image_url": "https://i.ytimg.com/vi/MSntW5Nmq4w/hqdefault.jpg",
+      "metrics": {
+        "yt_views_per_hour": 4485,
+        "yt_views_per_hour_estimated": false,
+        "yt_accel": 1.53,
+        "wiki_day": "2026-12-18",
+        "wiki_ko_views": 63,
+        "wiki_ko_ratio": 1.67,
+        "wiki_en_views": 571,
+        "wiki_en_ratio": 0.97,
+        "headlines_24h": 0,
+        "headlines_ko_24h": 0
+      },
+      "signals": {
+        "youtube": 0.335,
+        "accel": 0.305,
+        "new_release": 0.0,
+        "wiki": 0.06,
+        "news": 0.0,
+        "search": 0.196
+      },
+      "top_video": {
+        "video_id": "MSntW5Nmq4w",
+        "title": "NMIXX(엔믹스) ‘Heavy Serenade’ Live Clip @NMIXX 1ST WORLD TOUR ‘EPISODE 1: ZERO FRONTIER’ FINALE",
+        "url": "https://www.youtube.com/watch?v=MSntW5Nmq4w",
+        "kind": "perf",
+        "published_at": "2026-12-17T09:00:04Z",
+        "views": 411559,
+        "channel_name": "NMIXX"
+      },
+      "headlines": [],
+      "links": {
+        "youtube_channel": "https://www.youtube.com/channel/UCnUAyD4t2LkvW68YrDh7fDg",
+        "wikipedia_en": "https://en.wikipedia.org/wiki/Nmixx",
+        "wikipedia_ko": "https://ko.wikipedia.org/wiki/NMIXX"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "status": "ok",
+      "last_success_at": "2026-12-19T18:16:59Z",
+      "detail": "RSS 77/77 channels · API 30 units (578/9000 today)"
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "status": "ok",
+      "last_success_at": "2026-12-19T18:16:14Z",
+      "detail": "146/146 articles current (day 2026-12-18)"
+    },
+    {
+      "id": "yonhap",
+      "name": "Yonhap",
+      "status": "ok",
+      "last_success_at": "2026-12-19T18:16:15Z",
+      "detail": "120 items, 0 new"
+    },
+    {
+      "id": "soompi",
+      "name": "Soompi",
+      "status": "ok",
+      "last_success_at": "2026-12-19T18:16:14Z",
+      "detail": "not modified (304), 0 new"
+    },
+    {
+      "id": "koreaboo",
+      "name": "Koreaboo",
+      "status": "ok",
+      "last_success_at": "2026-12-19T18:16:14Z",
+      "detail": "not modified (304), 0 new"
+    },
+    {
+      "id": "naver",
+      "name": "Naver DataLab",
+      "status": "ok",
+      "last_success_at": "2026-12-19T18:16:14Z",
+      "detail": "0/82 current · day 2026-12-18 · 0 calls (34/300 today)"
+    }
+  ]
+}
