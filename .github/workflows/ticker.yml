@@ -11,6 +11,8 @@
 # "Actions: read and write". It is used for that one command only. The self-chain and the issue operations use the
 # built-in token, which may trigger workflow_dispatch (the documented exception to "events from GITHUB_TOKEN
 # don't start new runs").
+# Two watchdogs report here as issues: `feed-stale` (the feed is old) and `schedule-review-due` (the release schedule
+# needs a review; release alerts stop 24 hours after the last one).
 # `cancel-in-progress` keeps exactly one ticker alive: a new ticker replaces the old one.
 # The sparse cron below only restarts the chain if it ever dies.
 name: ticker
@@ -27,7 +29,7 @@ concurrency:
 permissions:
   actions: write # re-dispatch ticker.yml (the pipeline dispatch uses SEOULRISING_DISPATCH_TOKEN)
   contents: read
-  issues: write # staleness watchdog opens / comments on / closes the `feed-stale` issue
+  issues: write # both watchdogs open / comment on / close their issue (`feed-stale`, `schedule-review-due`)
 
 jobs:
   tick:
@@ -39,6 +41,7 @@ jobs:
       INTERVAL_SECONDS: 1800
       CHAIN_AFTER_SECONDS: 19800 # last dispatch at 5h, hand off at ~5h30m (job timeout 5h58m)
       FEED_URL: https://taejunoh.com/seoulpulse/trends.json
+      SCHEDULE_URL: https://api.seoulrising.com/v1/schedules
       STALE_AFTER_MINUTES: 75
       COMMENT_COOLDOWN_SECONDS: 10800 # at most one "still stale" comment per 3 hours
     steps:
@@ -117,6 +120,89 @@ jobs:
             fi
           }
 
+          # Schedule review watchdog: runs after each dispatch, in its own process (see the call in the loop).
+          # Last review 22h old -> open one `schedule-review-due` issue; 24h old (release alerts stop) -> comment once.
+          # Two failed or invalid reads in a row -> say so. Reviewed again -> comment "Recovered" and close.
+          # The issue is the only store: the last state marker written by the bot is the last announced state.
+          schedule_watchdog() {
+            local label=schedule-review-due dir="${RUNNER_TEMP:-/tmp}" file code state reviewed age bad issue num seen last text
+            file="$dir/schedule.json"
+            code=$(curl -sS --max-time 10 --retry 1 -o "$file" -w '%{http_code}' "$SCHEDULE_URL") || code=000
+            [ "$code" = 200 ] || file=/dev/null # never read an old response
+            # Prints "<state> <reviewed_at in UTC> <age_hours>" or "unreadable - -". A future time is a fault: nothing is sent then.
+            read -r state reviewed age < <(python3 -c '
+          import json, sys
+          from datetime import datetime, timezone
+          try:
+              t = datetime.fromisoformat(json.load(sys.stdin)["reviewed_at"].replace("Z", "+00:00"))
+              age = int(sys.argv[1]) - int(t.timestamp())
+              if t.tzinfo is None or age < 0:
+                  raise ValueError
+              state = "ok" if age < 79200 else "due" if age < 86400 else "stopped"
+              print(state, t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), age // 3600)
+          except Exception:
+              print("unreadable - -")
+          ' "$(date +%s)" < "$file")
+            state=${state:-unreadable} reviewed=${reviewed:--} age=${age:--} bad=0
+            if [ "$state" = unreadable ]; then
+              bad=$(( $(cat "$dir/schedule-bad" 2>/dev/null || echo 0) + 1 ))
+            fi
+            echo "$bad" > "$dir/schedule-bad"
+            echo "schedule watchdog: state=${state} reviewed_at=${reviewed} age=${age}h http=${code} bad=${bad}"
+            if [ "$state" = unreadable ] && [ "$bad" -lt 2 ]; then
+              return 0
+            fi
+
+            # REST, not `gh issue list --label`: that uses the search index, which lags and could cause a second issue.
+            issue=$(gh api "repos/${GH_REPO}/issues?labels=${label}&state=open&per_page=100" \
+              --jq '[.[] | select(.user.login == "github-actions[bot]" and .pull_request == null)][0] // empty
+                | "\(.number)\n\(.body)"') || {
+              echo "::warning::schedule watchdog could not list issues"
+              return 0
+            }
+            num=${issue%%$'\n'*}
+            if [ -z "$num" ] && [ "$state" = ok ]; then
+              return 0
+            fi
+            last=""
+            if [ -n "$num" ]; then
+              # Bot comments only: anyone can comment here, and a copied marker must not silence an alert.
+              seen=$(gh api --paginate "repos/${GH_REPO}/issues/${num}/comments?per_page=100" \
+                --jq '.[] | select(.user.login == "github-actions[bot]") | .body') || {
+                echo "::warning::schedule watchdog could not read #${num}"
+                return 0
+              }
+              last=$(printf '%s\n%s\n' "$issue" "$seen" \
+                | sed -n 's/^<!-- schedule-review-state: \([a-z]*\) -->.*$/\1/p' | tail -n 1)
+            fi
+
+            if [ "$last" != "$state" ]; then
+              # Public issue: keep it generic. The mention is what notifies the owner.
+              case "$state" in
+                ok) text="Recovered: last review ${reviewed}. Release alerts can be sent." ;;
+                due) text="@${GITHUB_REPOSITORY_OWNER} Last review: ${reviewed} (${age}h ago). Release alerts stop 24 hours after a review." ;;
+                stopped) text="@${GITHUB_REPOSITORY_OWNER} Last review: ${reviewed} (${age}h ago). Release alerts stop 24 hours after a review, so they are stopped until the next one." ;;
+                *) text="@${GITHUB_REPOSITORY_OWNER} The last review time could not be read or was not valid in two checks in a row. Release alerts may be stopped." ;;
+              esac
+              text+=$'\n\n'"<!-- schedule-review-state: ${state} -->"
+              if [ -z "$num" ]; then
+                gh label create "$label" --color D93F0B \
+                  --description "The release schedule needs a review" >/dev/null 2>&1 || true
+                gh issue create --title "Release schedule needs attention" --label "$label" --body "$text" \
+                  || echo "::warning::schedule watchdog could not open an issue"
+                return 0
+              fi
+              gh issue comment "$num" --body "$text" || {
+                echo "::warning::schedule watchdog could not comment on #${num}"
+                return 0
+              }
+            fi
+            if [ "$state" = ok ]; then
+              gh issue close "$num" || echo "::warning::schedule watchdog could not close #${num}"
+            fi
+          }
+          export -f schedule_watchdog
+
           start=$(date +%s)
           while :; do
             watchdog || true
@@ -128,6 +214,9 @@ jobs:
             else
               echo "::warning::pipeline dispatch failed at $(date -u +%H:%M:%SZ): ${err%%$'\n'*} (check the token and its expiry)"
             fi
+            # After the dispatch and in a child process with a time limit: a bug or a hang here cannot stop the loop.
+            env -u SEOULRISING_DISPATCH_TOKEN timeout -k 5 60 bash -c schedule_watchdog \
+              || echo "::warning::schedule watchdog failed or timed out"
             elapsed=$(( $(date +%s) - start ))
             if [ $(( elapsed + INTERVAL_SECONDS )) -ge "$CHAIN_AFTER_SECONDS" ]; then
               break
